@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MK Web Developer - We build premium, high-performance websites that grow businesses. Expert web design and development services.">
+    <meta name="keywords" content="Web Development, UI/UX Design, Premium Websites, Business Growth, MK Web Developer">
+    <meta name="author" content="MK Web Developer">
+    <title>MK Web Developer | We Build Websites That Grow Businesses</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://via.placeholder.com/32">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loader" class="loader-wrapper">
+        <div class="loader-content">
+            <div class="loader-circle"></div>
+            <div class="loader-text">MK</div>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Header / Navbar -->
+    <header id="header">
+        <nav class="navbar container">
+            <a href="#" class="logo">
+                <span class="logo-text">MK</span>
+                <span class="logo-sub">Web Dev</span>
+            </a>
+
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li class="nav-item"><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link btn-nav">Get Started</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section-padding">
+            <div class="parallax-bg" id="hero-parallax"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <h1 class="reveal-text">Elevate Your Brand With <br><span class="gradient-text">MK Web Developer</span></h1>
+                    <p class="hero-subtitle">
+                        <span id="typing-text"></span><span class="cursor">|</span>
+                    </p>
+                    <div class="hero-btns">
+                        <a href="#portfolio" class="btn btn-primary">View Our Work</a>
+                        <a href="#contact" class="btn btn-outline">Contact Us</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="glass-card hero-card">
+                        <div class="card-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <div class="card-content">
+                            <div class="skeleton-line"></div>
+                            <div class="skeleton-line short"></div>
+                            <div class="skeleton-box"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-down">
+                <a href="#about"><i class="fas fa-chevron-down"></i></a>
+            </div>
+        </section>
+
+        <!-- Stats / Counters Section -->
+        <section class="stats container">
+            <div class="stats-grid">
+                <div class="stat-item" data-reveal="bottom">
+                    <h3 class="counter" data-target="150">0</h3>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="stat-item" data-reveal="bottom">
+                    <h3 class="counter" data-target="120">0</h3>
+                    <p>Happy Clients</p>
+                </div>
+                <div class="stat-item" data-reveal="bottom">
+                    <h3 class="counter" data-target="10">0</h3>
+                    <p>Years Experience</p>
+                </div>
+                <div class="stat-item" data-reveal="bottom">
+                    <h3 class="counter" data-target="25">0</h3>
+                    <p>Awards Won</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section-padding">
+            <div class="container">
+                <div class="about-wrapper">
+                    <div class="about-image" data-reveal="left">
+                        <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&q=80&w=800" alt="MK Web Developer Studio" class="img-responsive">
+                        <div class="experience-badge">
+                            <span>10+</span>
+                            <p>Years of Excellence</p>
+                        </div>
+                    </div>
+                    <div class="about-content" data-reveal="right">
+                        <span class="section-tag">About Us</span>
+                        <h2>Crafting Digital Excellence Since 2014</h2>
+                        <p>We are a premium web design agency dedicated to building high-end digital experiences. At MK Web Developer, we combine artistic vision with technical precision to deliver websites that don't just look stunning—they perform.</p>
+                        <p>Our mission is to help businesses grow by leveraging the latest web technologies and user-centric design principles.</p>
+                        <ul class="about-list">
+                            <li><i class="fas fa-check-circle"></i> Custom-tailored solutions</li>
+                            <li><i class="fas fa-check-circle"></i> Performance-optimized code</li>
+                            <li><i class="fas fa-check-circle"></i> Seamless user experience</li>
+                        </ul>
+                        <a href="#services" class="btn btn-secondary">Our Strategy</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services section-padding alternate-bg">
+            <div class="container">
+                <div class="section-header center" data-reveal="top">
+                    <span class="section-tag">What We Do</span>
+                    <h2>Our Premium Services</h2>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card glass-morphism" data-reveal="bottom">
+                        <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
+                        <h3>Web Development</h3>
+                        <p>High-performance, scalable websites built with the latest technologies to ensure speed and security.</p>
+                    </div>
+                    <div class="service-card glass-morphism" data-reveal="bottom">
+                        <div class="service-icon"><i class="fas fa-paint-brush"></i></div>
+                        <h3>UI/UX Design</h3>
+                        <p>Intuitive and aesthetically pleasing interfaces designed to convert visitors into loyal customers.</p>
+                    </div>
+                    <div class="service-card glass-morphism" data-reveal="bottom">
+                        <div class="service-icon"><i class="fas fa-shopping-cart"></i></div>
+                        <h3>E-Commerce</h3>
+                        <p>Powerful online stores with seamless payment integration and optimized checkout experiences.</p>
+                    </div>
+                    <div class="service-card glass-morphism" data-reveal="bottom">
+                        <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+                        <h3>Mobile First</h3>
+                        <p>Responsive designs that look and work perfectly on every screen size, from mobile to desktop.</p>
+                    </div>
+                    <div class="service-card glass-morphism" data-reveal="bottom">
+                        <div class="service-icon"><i class="fas fa-search-dollar"></i></div>
+                        <h3>SEO Mastery</h3>
+                        <p>Strategic search engine optimization to boost your visibility and drive organic traffic.</p>
+                    </div>
+                    <div class="service-card glass-morphism" data-reveal="bottom">
+                        <div class="service-icon"><i class="fas fa-rocket"></i></div>
+                        <h3>Brand Strategy</h3>
+                        <p>Comprehensive digital branding that helps you stand out in a competitive market.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section class="why-us section-padding">
+            <div class="container">
+                <div class="why-us-wrapper">
+                    <div class="why-us-content" data-reveal="left">
+                        <span class="section-tag">Why Choose Us</span>
+                        <h2>We Deliver More Than Just a Website</h2>
+                        <div class="why-item">
+                            <div class="why-icon"><i class="fas fa-bolt"></i></div>
+                            <div>
+                                <h4>Blazing Fast Speed</h4>
+                                <p>We optimize every line of code for maximum loading speed and performance.</p>
+                            </div>
+                        </div>
+                        <div class="why-item">
+                            <div class="why-icon"><i class="fas fa-shield-alt"></i></div>
+                            <div>
+                                <h4>Premium Security</h4>
+                                <p>Your data and your users' privacy are our top priority with industry-standard security.</p>
+                            </div>
+                        </div>
+                        <div class="why-item">
+                            <div class="why-icon"><i class="fas fa-headset"></i></div>
+                            <div>
+                                <h4>24/7 Support</h4>
+                                <p>We are always here to help you maintain and grow your digital presence.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="why-us-image" data-reveal="right">
+                        <div class="floating-img">
+                            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&q=80&w=800" alt="Tech Excellence" class="img-responsive">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="portfolio section-padding alternate-bg">
+            <div class="container">
+                <div class="section-header center" data-reveal="top">
+                    <span class="section-tag">Portfolio</span>
+                    <h2>Our Recent Masterpieces</h2>
+                </div>
+                
+                <div class="portfolio-filters" data-reveal="bottom">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="business">Business</button>
+                    <button class="filter-btn" data-filter="health">Health</button>
+                    <button class="filter-btn" data-filter="lifestyle">Lifestyle</button>
+                </div>
+
+                <div class="portfolio-grid">
+                    <!-- Project 1: Clinic -->
+                    <div class="portfolio-item" data-category="health" data-reveal="bottom">
+                        <div class="portfolio-img">
+                            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=600" alt="Clinic Website">
+                            <div class="portfolio-overlay">
+                                <a href="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=1200" class="lightbox-trigger"><i class="fas fa-search-plus"></i></a>
+                                <div class="portfolio-info">
+                                    <h4>Modern Clinic</h4>
+                                    <p>Healthcare & Medical</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 2: Restaurant -->
+                    <div class="portfolio-item" data-category="lifestyle" data-reveal="bottom">
+                        <div class="portfolio-img">
+                            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=600" alt="Restaurant Website">
+                            <div class="portfolio-overlay">
+                                <a href="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=1200" class="lightbox-trigger"><i class="fas fa-search-plus"></i></a>
+                                <div class="portfolio-info">
+                                    <h4>The Gourmet Hub</h4>
+                                    <p>Dining & Lifestyle</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 3: School -->
+                    <div class="portfolio-item" data-category="business" data-reveal="bottom">
+                        <div class="portfolio-img">
+                            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=600" alt="School Website">
+                            <div class="portfolio-overlay">
+                                <a href="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=1200" class="lightbox-trigger"><i class="fas fa-search-plus"></i></a>
+                                <div class="portfolio-info">
+                                    <h4>Elite Academy</h4>
+                                    <p>Education</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 4: Gym -->
+                    <div class="portfolio-item" data-category="lifestyle" data-reveal="bottom">
+                        <div class="portfolio-img">
+                            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&q=80&w=600" alt="Gym Website">
+                            <div class="portfolio-overlay">
+                                <a href="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&q=80&w=1200" class="lightbox-trigger"><i class="fas fa-search-plus"></i></a>
+                                <div class="portfolio-info">
+                                    <h4>Iron Fitness</h4>
+                                    <p>Sports & Gym</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 5: Lawyer -->
+                    <div class="portfolio-item" data-category="business" data-reveal="bottom">
+                        <div class="portfolio-img">
+                            <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&q=80&w=600" alt="Lawyer Website">
+                            <div class="portfolio-overlay">
+                                <a href="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&q=80&w=1200" class="lightbox-trigger"><i class="fas fa-search-plus"></i></a>
+                                <div class="portfolio-info">
+                                    <h4>Justice Partners</h4>
+                                    <p>Legal Services</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 6: Business -->
+                    <div class="portfolio-item" data-category="business" data-reveal="bottom">
+                        <div class="portfolio-img">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=600" alt="Business Website">
+                            <div class="portfolio-overlay">
+                                <a href="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=1200" class="lightbox-trigger"><i class="fas fa-search-plus"></i></a>
+                                <div class="portfolio-info">
+                                    <h4>Tech Venture</h4>
+                                    <p>Corporate Business</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Section -->
+        <section class="process section-padding">
+            <div class="container">
+                <div class="section-header center" data-reveal="top">
+                    <span class="section-tag">Workflow</span>
+                    <h2>How We Work</h2>
+                </div>
+                <div class="process-steps">
+                    <div class="step" data-reveal="bottom">
+                        <div class="step-number">01</div>
+                        <h4>Discovery</h4>
+                        <p>We analyze your business goals and audience needs.</p>
+                    </div>
+                    <div class="step" data-reveal="bottom">
+                        <div class="step-number">02</div>
+                        <h4>Design</h4>
+                        <p>Creating high-fidelity prototypes and aesthetic layouts.</p>
+                    </div>
+                    <div class="step" data-reveal="bottom">
+                        <div class="step-number">03</div>
+                        <h4>Development</h4>
+                        <p>Transforming designs into production-ready, clean code.</p>
+                    </div>
+                    <div class="step" data-reveal="bottom">
+                        <div class="step-number">04</div>
+                        <h4>Launch</h4>
+                        <p>Rigorous testing followed by a seamless project launch.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="pricing" class="pricing section-padding alternate-bg">
+            <div class="container">
+                <div class="section-header center" data-reveal="top">
+                    <span class="section-tag">Plans</span>
+                    <h2>Flexible Pricing</h2>
+                </div>
+                <div class="pricing-grid">
+                    <!-- Standard -->
+                    <div class="pricing-card" data-reveal="bottom">
+                        <h3>Starter</h3>
+                        <div class="price"><span>$</span>499</div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> 5 Pages</li>
+                            <li><i class="fas fa-check"></i> Responsive Design</li>
+                            <li><i class="fas fa-check"></i> SEO Basic</li>
+                            <li><i class="fas fa-times"></i> E-Commerce</li>
+                            <li><i class="fas fa-times"></i> Premium Support</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline">Choose Plan</a>
+                    </div>
+                    <!-- Premium -->
+                    <div class="pricing-card featured" data-reveal="bottom">
+                        <div class="popular-tag">Best Value</div>
+                        <h3>Professional</h3>
+                        <div class="price"><span>$</span>999</div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> Unlimited Pages</li>
+                            <li><i class="fas fa-check"></i> High Performance</li>
+                            <li><i class="fas fa-check"></i> Advanced SEO</li>
+                            <li><i class="fas fa-check"></i> Contact Forms</li>
+                            <li><i class="fas fa-check"></i> 3 Months Support</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary">Choose Plan</a>
+                    </div>
+                    <!-- Luxury -->
+                    <div class="pricing-card" data-reveal="bottom">
+                        <h3>Enterprise</h3>
+                        <div class="price"><span>$</span>1999</div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> Custom Web App</li>
+                            <li><i class="fas fa-check"></i> E-Commerce Ready</li>
+                            <li><i class="fas fa-check"></i> Dedicated Manager</li>
+                            <li><i class="fas fa-check"></i> Security Suite</li>
+                            <li><i class="fas fa-check"></i> 1 Year Support</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline">Choose Plan</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials section-padding">
+            <div class="container">
+                <div class="section-header center" data-reveal="top">
+                    <span class="section-tag">Testimonials</span>
+                    <h2>What Our Clients Say</h2>
+                </div>
+                <div class="testimonial-slider-container" data-reveal="bottom">
+                    <div class="testimonial-slider">
+                        <div class="testimonial-slide active">
+                            <div class="testimonial-content">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                                <p>"MK Web Developer transformed our outdated site into a modern powerhouse. Our conversions increased by 40% in just two months!"</p>
+                                <div class="client-info">
+                                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Client">
+                                    <div>
+                                        <h5>James Wilson</h5>
+                                        <span>CEO, TechVentures</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- More slides will be handled by JS -->
+                    </div>
+                    <div class="slider-controls">
+                        <button class="prev-slide"><i class="fas fa-arrow-left"></i></button>
+                        <button class="next-slide"><i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq section-padding alternate-bg">
+            <div class="container">
+                <div class="section-header center" data-reveal="top">
+                    <span class="section-tag">FAQ</span>
+                    <h2>Frequently Asked Questions</h2>
+                </div>
+                <div class="faq-accordion" data-reveal="bottom">
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            <h4>How long does a typical project take?</h4>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="accordion-body">
+                            <p>Typically, a standard business website takes 2-4 weeks, while complex e-commerce or custom applications can take 6-12 weeks depending on the requirements.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            <h4>Do you provide website maintenance?</h4>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="accordion-body">
+                            <p>Yes, we offer various maintenance packages to keep your website secure, updated, and performing at its best.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            <h4>Is the website SEO-friendly?</h4>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="accordion-body">
+                            <p>Absolutely. Every website we build follows SEO best practices, including semantic HTML, fast loading speeds, and mobile optimization.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section-padding">
+            <div class="container">
+                <div class="contact-wrapper">
+                    <div class="contact-info" data-reveal="left">
+                        <span class="section-tag">Contact</span>
+                        <h2>Let's Start Your Project</h2>
+                        <p>Have a vision? We have the tools to bring it to life. Reach out today for a free consultation.</p>
+                        
+                        <div class="info-list">
+                            <div class="info-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <h5>Email Us</h5>
+                                    <p>hello@mkwebdev.com</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-phone-alt"></i>
+                                <div>
+                                    <h5>Call Us</h5>
+                                    <p>+1 (234) 567-890</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <h5>Visit Us</h5>
+                                    <p>123 Digital Ave, New York, NY</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container glass-morphism" data-reveal="right">
+                        <form id="contact-form" novalidate>
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" placeholder="Your Name" required>
+                                <span class="error-msg">Please enter your name</span>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder="Your Email" required>
+                                <span class="error-msg">Please enter a valid email</span>
+                            </div>
+                            <div class="form-group">
+                                <select id="subject" name="subject" required>
+                                    <option value="" disabled selected>Select Service</option>
+                                    <option value="web-dev">Web Development</option>
+                                    <option value="uiux">UI/UX Design</option>
+                                    <option value="ecommerce">E-Commerce</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" name="message" placeholder="Project Details" rows="5" required></textarea>
+                                <span class="error-msg">Please enter your project details</span>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                        </form>
+                        <div id="form-success" class="form-message hidden">
+                            <i class="fas fa-check-circle"></i>
+                            <p>Message sent successfully!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-text">MK</span>
+                        <span class="logo-sub">Web Dev</span>
+                    </a>
+                    <p>Creating digital excellence through innovation and design.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#faq">FAQs</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for digital trends and updates.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Email Address" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 MK Web Developer. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Image Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" aria-label="Back to Top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/1234567890" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
